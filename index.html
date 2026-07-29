@@ -1,25 +1,22 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Notes App</title>
-    <link rel="stylesheet" href="notes.css">
-
+    <title>My Notes</title>
+    <link rel="stylesheet" href="notesn.css">
 </head>
 <body>
     <div class="container">
-        <h1><img src="https://th.bing.com/th/id/OIP.B3tFd4Xe_qe5d2daXn6QlAHaHa?w=186&h=187&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3 "> My Notes </h1>
-        <button class="btn">Create Note</button>
-        <div class="notes-container">
-            <!-- Notes will be displayed here -->
-             <!-- <p contenteditable="true" class="inputbox">
-               <img src="https://th.bing.com/th/id/OIP.iR8xRX_MXI9p0XHIMSgvmgHaIA?w=155&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
-
-
-             </p> -->
+        <header class="header">
+            <h1>📝 My Notes</h1>
+            <button class="btn" id="addNoteBtn">+ Create Note</button>
+        </header>
+        <div class="notes-container" id="notesContainer">
+            <!-- Notes will appear here -->
         </div>
     </div>
-    <script src="notes.js"></script>
+    <script src="notesn.js"></script>
 </body>
 </html>
