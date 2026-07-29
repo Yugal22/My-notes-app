@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #cf9aff, #95c0ff);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.header h1 {
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn {
+    background-color: blueviolet;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 24px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(138, 43, 226, 0.4);
+}
+
+.btn:hover {
+    background-color: #7b00e0;
+    transform: translateY(-2px);
+}
+
+/* Notes Container */
+.notes-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Individual Note Card */
+.note-card {
+    background: #ffffff;
+    border-radius: 10px;
+    width: 280px;
+    min-height: 180px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+}
+
+.note-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Note Title Input */
+.note-title {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #e0e0e0;
+    outline: none;
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    padding: 5px 0;
+    margin-bottom: 10px;
+    background: transparent;
+    transition: border-color 0.2s ease;
+}
+
+.note-title:focus {
+    border-bottom-color: blueviolet;
+}
+
+.note-title::placeholder {
+    color: #aaa;
+    font-weight: 400;
+}
+
+/* Note Content */
+.note-content {
+    flex: 1;
+    outline: none;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    word-break: break-word;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    min-height: 80px;
+    padding-bottom: 30px;
+}
+
+.note-content:empty::before {
+    content: 'Write your note here...';
+    color: #bbb;
+}
+
+/* Delete Button */
+.delete-btn {
+    position: absolute;
+    bottom: 10px;
+    right: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #ccc;
+    transition: color 0.2s ease;
+    padding: 2px;
+}
+
+.delete-btn:hover {
+    color: #ff4444;
+}
+
+/* Empty State */
+.empty-state {
+    color: rgba(255,255,255,0.7);
+    font-size: 18px;
+    text-align: center;
+    margin-top: 80px;
+    width: 100%;
+}
